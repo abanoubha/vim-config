@@ -74,12 +74,12 @@ if has('wsl')
 endif
 
 " set arabic " this one command equals all 5 below
-set keymap=arabic " remapping your keyboard to a standard Arabic layout
-set delcombine " deleting composing characters (like diacritics) individually
+"set keymap=arabic " remapping your keyboard to a standard Arabic layout
+"set delcombine " deleting composing characters (like diacritics) individually
 "set rightleft " (set rl) Switches the window orientation to right-to-left
 "set rightleftcmd " (set rlc) Enables right-to-left editing on the command
 "line (e.g., for search commands)
-set arabicshape " visual character alternations (shaping, composing, combining) for Arabic
+"set arabicshape " visual character alternations (shaping, composing, combining) for Arabic
 
 set termbidi
 
