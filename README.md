@@ -2,6 +2,9 @@
 
 My simple VIM config.
 
+> [!NOTE]
+> This config is opinionated and created by Abanoub Hanna, for Abanoub Hanna. You can use it as you like.
+
 ## installation
 
 To use this simple VIM config, you call follow these two steps:
