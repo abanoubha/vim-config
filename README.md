@@ -45,4 +45,5 @@ end
 - vim config (this repo)
 - [nvim config](https://github.com/abanoubha/nvim)
 - fish shell config (currently private)
+- [ghostty config](https://github.com/abanoubha/ghostty)
 
