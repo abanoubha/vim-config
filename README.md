@@ -39,5 +39,7 @@ end
 
 ## my other configs / dotfiles
 
-- [fish shell config](https://github.com/abanoubha/fish.git)
+- vim config (this repo)
+- [nvim config](https://github.com/abanoubha/nvim)
+- fish shell config (currently private)
 
